@@ -2,7 +2,7 @@
 
 El viajero carga cuánto quiere gastar (en pesos o en dólares), cuántas personas viajan y cuántos días tiene. Piru le propone circuitos que recorren varios lugares de Jujuy, con el desglose de costos, fotos y el recorrido en el mapa. Puede reservar desde un checkout, y los **colaboradores** (guías, hoteles y restaurantes) reciben la solicitud en su panel.
 
-La documentación está en [`doc/`](doc/). La arquitectura es [DOC-04A](doc/04_diseno_arquitectura/DOC-04A_flujo_arquitectura.md) y los casos de prueba están en [DOC-06](doc/06_proc_entrega/DOC-06_casos_de_prueba.md).
+La documentación vive en el repositorio **piru-data** ([`../piru-data/doc/`](../piru-data/doc/)). La arquitectura es [DOC-04A](../piru-data/doc/03_diseno/DOC-03-Ciclo-1-flujo_arquitectura.md) y los casos de prueba están en [DOC-06](../piru-data/doc/05_pruebas/DOC-05-Ciclo-1-casos_de_prueba.md).
 
 ## Estructura
 
@@ -10,7 +10,8 @@ La documentación está en [`doc/`](doc/). La arquitectura es [DOC-04A](doc/04_d
 |---|---|
 | `backend/` | Spring Boot 4, Java 21, monolito modular: `planes`, `presupuesto`, `promociones`, `mapa`, `cotizacion`, `solicitudes`, `colaboradores`, `usuarios`. |
 | `frontend/` | Next.js 16 + Tailwind + Auth.js. Viajero, checkout y paneles de colaborador. |
-| `doc/` | Idea, análisis, diseño visual, arquitectura y casos de prueba. |
+
+> La documentación (idea, requisitos, análisis, diseño, implementación y pruebas) vive en el repositorio hermano **piru-data**, organizada en `doc/` por etapa: `01_requisitos`, `02_analisis`, `03_diseno`, `04_implementacion`, `05_pruebas` (`00_hackaton` se conserva como registro del origen).
 
 ## Qué hace (iteración 2)
 
